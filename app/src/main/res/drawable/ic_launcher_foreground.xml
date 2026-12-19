@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer dial -->
+    <path
+        android:pathData="M54,22 A32,32 0 1,0 54,86 A32,32 0 1,0 54,22"
+        android:strokeColor="#E3B27A"
+        android:strokeWidth="3.2"
+        android:fillColor="#00000000" />
+
+    <!-- Inner ring, a soft accent -->
+    <path
+        android:pathData="M54,29 A25,25 0 1,0 54,79 A25,25 0 1,0 54,29"
+        android:strokeColor="#6FA8A4"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.55"
+        android:fillColor="#00000000" />
+
+    <!-- Hour hand -->
+    <path
+        android:pathData="M54,54 L43,44"
+        android:strokeColor="#E3B27A"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Minute hand -->
+    <path
+        android:pathData="M54,54 L68,43"
+        android:strokeColor="#E3B27A"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Centre pin -->
+    <path
+        android:pathData="M54,50.5 A3.5,3.5 0 1,0 54,57.5 A3.5,3.5 0 1,0 54,50.5"
+        android:fillColor="#E3B27A" />
+</vector>
