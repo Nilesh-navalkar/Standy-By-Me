@@ -24,12 +24,12 @@ Right square, top to bottom:
 
 ## Screenshots
 
-> `![Standby screen](misc/Page1.jpg)`
-> `![Standby screen](misc/Page2.jpg)`
-> `![Standby screen](misc/Page3.jpg)`
-> `![Standby screen](misc/Page4.jpg)`
-> `![Standby screen](misc/Page5.jpg)`
-> `![Standby screen](misc/Page6.jpg)`
+![Standby screen 1](misc/Page1.jpg)
+![Standby screen 2](misc/Page2.jpg)
+![Standby screen 3](misc/Page3.jpg)
+![Standby screen 4](misc/Page4.jpg)
+![Standby screen 5](misc/Page5.jpg)
+![Standby screen 6](misc/Page6.jpg)
 
 ## Features
 
